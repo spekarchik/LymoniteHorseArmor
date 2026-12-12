@@ -26,6 +26,8 @@ However, rough terrain and Powder Snow often make long journeys frustrating.
 - 🪂 Horses take **50% less fall damage** in addition to vanilla reduction
 - 🏔 Makes **mountain travel much more comfortable**
 
+![The Knowledge Behind Lymonite](https://github.com/spekarchik/LymoniteHorseArmor/blob/main/images/2026-10-10_23.07.32_crop.png)
+
 ### Obtaining
 
 The armor can be discovered during exploration, or crafted if you uncover the forgotten knowledge behind it.
@@ -51,6 +53,8 @@ Using a **Smithing Table**, the armor can be crafted with:
 - Lymonite Ingot
 → Lymonite Horse Armor
 
+![Lymonite Horse Armor Recipe](https://github.com/spekarchik/LymoniteHorseArmor/blob/main/images/2026-06-02_22.36.58_cr.png)
+
 The **Handbook is not consumed** during crafting.
 
 ---
@@ -66,8 +70,12 @@ To craft Lymonite Horse Armor, players need **Lymonite Ingots**, which are made 
 - Torchflower Seeds
 → Lymonite Mixture (unshaped recipe)
 
+![Lymonite Horse Armor Recipe](https://github.com/spekarchik/LymoniteHorseArmor/blob/main/images/2026-06-02_22.36.21_cr.png)
+
 The mixture can then be refined in any furnace:
 - **Smelting or Blasting** Lymonite Mixture → **Lymonite Ingot**
+
+![Lymonite Mixture Recipe](https://github.com/spekarchik/LymoniteHorseArmor/blob/main/images/2026-06-02_23.02.16_cr.png)
 
 This allows players to craft Lymonite Horse Armor even without finding loot, once they have discovered the ancient formula.
 
