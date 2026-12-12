@@ -2,6 +2,8 @@
 
 Travel through snowy mountains with your horse!
 
+![Lymonite Horse Armor](https://github.com/spekarchik/LymoniteHorseArmor/blob/main/images/2026-03-13_02.52.44.jpg)
+
 ---
 
 ## Ride Your Horse Through the Mountains
